@@ -1,0 +1,77 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background-color: #111;
+}
+.navbar {
+  width: 100;
+  height: 6rem;
+  background-color: #222;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  padding: 1rem 2rem;
+  box-sizing: border-box;
+}
+
+a,
+.navbar h2 {
+  text-decoration: none;
+  color: azure;
+  background-color: #222;
+}
+.home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #111;
+  padding: 0 2rem;
+}
+.home form {
+  display: flex;
+  justify-content: center;
+  margin: 1rem;
+}
+form input {
+  height: 2.6rem;
+  width: 13rem;
+  background-color: white;
+  padding: 0.6rem;
+}
+input::placeholder {
+}
+form button {
+  background-color: whitesmoke;
+  padding: 0.5rem;
+}
+.movie-list {
+  width: 90vw;
+  /*border: 1px solid red;
+  background-color: rgb(171, 171, 42); */
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+#p {
+  color: aqua;
+}
+.movie-card {
+  background-color: #222;
+  color: white;
+  width: 200px;
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.3rem;
+}
+.movie-card img {
+  width: 100%;
+}
